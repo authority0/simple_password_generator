@@ -49,8 +49,6 @@ int main(int argc, char ** argv){
 		return 0;
 	}
 
-	printf("%d", atoi(argv[1]));
-
 	gen_passwd(atoi(argv[1]), NULL);
 	
 	return 0;
